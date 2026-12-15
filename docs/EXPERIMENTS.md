@@ -36,6 +36,15 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E30 | EQ analógico de cinco bandas | LA3600 | P1 | headroom; Q; ruído |
 | E31 | EQ analógico programável | LA3600 + controle resistivo | P2 | limites dos digipots; transientes |
 | E32 | Feedback espectral de delay | LA3600 + MN3205 + LM13700 | P2 | estabilidade da malha |
+| E33 | Dynamic bandwidth lab | LM1894N | P1 | detector; sensitivity; headroom |
+| E34 | DNR para BBD | LM1894N + MN3205 | P1 | pumping; feedback stability |
+| E35 | dbx compander lab | AN6291 | P1 | access to encode/decode; tracking |
+| E36 | Vintage preamp comparison | TA7063P / LA3161 / BA301 | P1 | bias; noise; clipping |
+| E37 | JFET characterization fixture | RP2040 + DAC/ADC | P1 | precision; negative gate bias |
+| E38 | Matched JFET phaser | 2N5951 / BF244 / measured sets | P1 | matching; VCR linearity |
+| E39 | JFET preamp and saturation | J201 / BF245 / MPF102 / 2SK117 / 2SK170 | P1 | individual bias; headroom |
+
+Novos experimentos: [Vintage audio ICs and JFET Lab](JFET_AND_DYNAMICS.md).
 
 Novos experimentos: [Spectral sensing and analog EQ](SPECTRAL_CONTROL.md).
 
