@@ -2,7 +2,7 @@ part,family,quantity,package,status,applications
 TDA1022,BBD,2,,reported,flanger; through-zero; chorus
 MN3205,BBD,~5,special DIP-8,reported,delay; multitap
 MN3207 / BL3207,BBD,~6-7 combined,,reported,chorus; ensemble; modulation
-NE570 / NE571,compander,,SMD and PTH,exact markings pending,noise reduction; dynamics
+NE571,compander,,SMD and PTH reported for family,NE571 confirmed; NE570 not separately confirmed,noise reduction; dynamics
 RP2040-Zero,MCU,multiple,module,reported,PIO clock; modulation; CV
 CA3080,OTA,,,reported,VCA; filter; phaser
 LM3080,OTA,,,reported,VCA; filter; phaser
@@ -26,7 +26,7 @@ LMC567,CMOS tone decoder PLL,multiple,,reported,low-power tone detection; trigge
 LM301,op amp,multiple,metal can,reported; suffix pending,compensation experiments; clipping
 CA3130,BiMOS op amp,multiple,metal can,reported,high impedance buffer; envelope hold
 LA3600,graphic EQ,,DIP-16,reported; quantity pending,5-band mono EQ; feedback shaping
-Unknown spectrum analyzer IC,spectral detector,,,reported; candidate MSGEQ7 or BA383x; marking pending,spectral modulation; band envelopes
+BA3830,spectral detector,,,reported; BA3830S datasheet reference; confirm suffix and package,six band envelopes; spectral modulation
 AN / TA / BA audio ICs,mixed audio ICs,multiple,,reported; exact codes pending,preamps; dynamics; filters; routing pending identification
 TA7063P,audio preamp,,,reported; original full datasheet pending,booster; vintage preamp
 AN6291,dbx II stereo noise reduction,,,reported; topology review pending,companding; dynamics
@@ -79,3 +79,25 @@ MP38,Ge BJT NPN,,,reported; Cyrillic MP38; suffix pending,negative ground fuzz; 
 2SK40,N-channel JFET,,,reported,buffer; preamp
 2N5458,N-channel JFET,,,reported,phaser; tremolo; preamp
 CA307S,bipolar op amp,,TO-5 8-lead DIL-CAN,reported; RCA File 785; pin diagram image not verified,vintage op amp comparison; filters
+CA3089,FM IF system,,,reported; datasheet review pending,FM detector; experimental FM processing
+TA7064P,AF amplifier driver,,,reported; secondary catalog,vintage driver
+CA3054,dual differential transistor array,,,reported,waveshaper; balanced modulation
+TBA920,TV horizontal oscillator and sync,,,reported,low priority; timing research
+TA7313AP,audio power amplifier,,,reported; original sheet pending,small practice amplifier
+TDA3048,infrared receiver IC,,,reported; suffix verify,remote control experiments
+TDA7053,stereo audio power amplifier,,,reported; suffix verify,stereo monitor
+CA3083,five independent NPN transistor array,,,reported,ladder; current mirrors; differential stages
+AN360,low noise preamplifier,,,reported; secondary catalog,vintage preamp
+LM359,dual Norton current differencing amplifier,,,reported,VC filter; oscillators
+LM3900,quad Norton current differencing amplifier,,,reported,Serge-inspired waveshaping; function generator
+TA7784,dual autoreverse tape preamplifier,,,reported; suffix verify,vintage preamp
+MC44603,switch-mode PWM supply controller,,,reported; not audio,power research only
+TDA1522,stereo cassette head preamplifier and equalizer,,,reported,tape EQ; preamp
+TDA7231,mono audio power amplifier,,,reported; suffix verify,small practice amplifier
+AN5256,TV sound IF detector and AF output,,,reported,low priority; receiver research
+TDA1905,mono audio power amplifier with mute,,,reported,practice amplifier
+UPC1316,dual audio power amplifier,,,reported; suffix verify,stereo monitor
+MC3403N,quad operational amplifier,,,reported,filters; mixers; CV
+TDA7267,mono audio power amplifier,,,reported; distinguish A variant,practice amplifier
+TDA2822,dual low voltage audio power amplifier,,,reported; distinguish M variant,stereo monitor; bridge amp
+MP11,Ge BJT NPN,,,reported; suffix pending,negative ground fuzz; booster
