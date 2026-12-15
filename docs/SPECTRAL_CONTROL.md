@@ -1,6 +1,6 @@
 # Spectral sensing and analog equalization
 
-Status: propostas de pesquisa; hardware e firmware não implementados. O proprietário confirmou LA3600 e relatou um CI de analisador de espectro sem marcação disponível. MSGEQ7 e BA3830/BA3834 são candidatos, não itens de estoque confirmados.
+Status: propostas de pesquisa; hardware e firmware não implementados. O proprietário confirmou LA3600 e BA3830 (sufixo pendente). BA3830 é o candidato prioritário ao sensor anteriormente não identificado. MSGEQ7 e BA3834 são alternativas de referência, não estoque confirmado. Ver atualização ao final.
 
 ## E28 — Spectral sensor
 
@@ -29,3 +29,6 @@ EQ LA3600 no caminho de feedback de MN3205 e VCA LM13700 controlado por envelope
 ## Famílias AN / TA / BA
 
 Relato de vários CIs de áudio sem códigos completos. Prefixos frequentemente associados a Matsushita/Panasonic (AN), Toshiba (TA) e ROHM (BA), mas não garantem fabricante nem função. Identificar marcação completa, sufixo, fabricante, encapsulamento, quantidade e datasheet. Buscar preamps, ALC/AGC, VCAs, tone control, filtros, Dolby/noise reduction (dependente de modelo), switches, headphone amps e power amps. Não registrar exemplos hipotéticos como estoque confirmado. Referência inicial [Panasonic selection guide 1990](https://manuals.plus/m/ab85748fa40203a445a25f3eb87ce4f9a622bbabd32e56379b24d7d8f6e7450e).
+
+## Update — BA3830 confirmed by owner (suffix pending)
+[ROHM BA3830S original datasheet](https://media.digikey.com/pdf/Data%20Sheets/Rohm%20PDFs/BA3830S.pdf), printed pp. 583–585; block diagram and electrical table visually checked. Six parallel BPF+detector outputs, pins 17–12; centers 63, 150, 330, 1000, 3300, 10000 Hz nominal; pin 11 separate REC LEVEL detector, not seventh spectral band. Supply recommended 4.5–8 V; 3.8 mA typical at 5 V, Q=4.5, 4.2 V typical maximum band output at specified test level, 4.8 V REC LEVEL. Test conditions include 10 MΩ load, so use high impedance buffers and characterize loading. CD4051 can multiplex conditioned outputs into RP2040 ADC with safe voltage scaling and settling; alternatively use external ADC or independent analog CV conditioning. Verify switch supply/logic levels and reset timing. Do not apply MSGEQ7 reset/strobe sequence or treat outputs as raw band audio. E28/E29 prioritize this part; E51 compares direct analog CV with MCU modulation. Datasheet pin labels not a complete wiring plan.
