@@ -20,7 +20,6 @@ MAX1044,charge pump,,,reported,negative rail; check current budget
 SL360C,matched NPN pair,,metal can,reported; catalog designation verified,differential waveshaper; exponential converter
 CA3086,transistor array,,DIP-14,reported confirmed; other arrays may remain unidentified,ladder; current mirrors; waveshaper
 DBA Robot IC,voice processor,,,probable HT8950; confirm marking,pitch; robotization
-2SK117 / 2SK44 / 2SK304 / 2N5951,JFET,,,previously reported,phaser; tremolo; buffer
 SL525C (possible SLC525 marking),RF IF amplifier,,,tentative identification; verify physical marking,carrier-based detector; experimental dynamics
 LM567,tone decoder PLL,multiple,including metal can,reported; suffix pending,frequency-selective triggers
 LMC567,CMOS tone decoder PLL,multiple,,reported,low-power tone detection; triggers
@@ -29,3 +28,21 @@ CA3130,BiMOS op amp,multiple,metal can,reported,high impedance buffer; envelope 
 LA3600,graphic EQ,,DIP-16,reported; quantity pending,5-band mono EQ; feedback shaping
 Unknown spectrum analyzer IC,spectral detector,,,reported; candidate MSGEQ7 or BA383x; marking pending,spectral modulation; band envelopes
 AN / TA / BA audio ICs,mixed audio ICs,multiple,,reported; exact codes pending,preamps; dynamics; filters; routing pending identification
+TA7063P,audio preamp,,,reported; original full datasheet pending,booster; vintage preamp
+AN6291,dbx II stereo noise reduction,,,reported; topology review pending,companding; dynamics
+LA3161,dual audio preamp,,SIP-8,reported,preamp; tape EQ
+BA301,audio preamp,,,reported; original full datasheet pending,booster; preamp
+LM1894N,dynamic noise reduction,,,reported; N package verify,adaptive bandwidth; BBD noise reduction
+BF244,JFET,,,reported; suffix pending,buffer; phaser
+BF245B,JFET,,,reported,buffer; preamp
+BF245C,JFET,,,reported,buffer; current source
+J201,JFET,,,reported,overdrive; buffer
+2N5951,JFET,,,reported,phaser; tremolo
+2SK117,JFET,,,reported,low noise preamp
+2SK170,JFET,,,reported,low noise preamp
+2SK304,JFET,,,reported,buffer; preamp
+2SK30,JFET,,,reported; suffix pending,buffer; switching
+2SK42,JFET,,,reported; exact datasheet pending,RF; experimental buffer
+BF551,unidentified transistor,,,reported as JFET; marking and type pending,unknown
+MPF102,JFET,,,reported,buffer; booster
+2SK44,JFET,,,previously reported; exact marking pending,experimental
