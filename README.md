@@ -1,0 +1,26 @@
+# Analog Playground
+
+**Real analog circuits. Programmable control. Open-ended musical experiments.**
+
+Laboratório de efeitos e síntese analógica baseado em componentes disponíveis em bancada, com controle digital opcional (RP2040/RP2350). O objetivo é construir, medir, ouvir e documentar circuitos reutilizáveis — não projetar imediatamente um multiefeitos completo.
+
+## Explore
+
+- [Inventário de componentes](inventory/components.csv) — estoque declarado, sem presumir quantidades desconhecidas.
+- [Catálogo de experimentos](docs/EXPERIMENTS.md) — ideias, dependências e prioridade.
+- [Arquitetura modular](docs/ARCHITECTURE.md) — áudio, alimentação, clocks e CV.
+- [Roadmap](docs/ROADMAP.md) — etapas verificáveis.
+- [SL360C](docs/SL360C.md) — referência e possíveis aplicações.
+- [Arrays de transistores](docs/TRANSISTOR_ARRAYS.md) — identificação e propostas de experimentos.
+- [Referências](docs/REFERENCES.md) — documentação a consultar.
+- [Firmware: M1](firmware/README.md) — especificação do gerador de clocks.
+- [Hardware](hardware/README.md) — critérios de projeto de células analógicas.
+- [Protocolo de experimentos](experiments/TEMPLATE.md).
+
+## Primeiro experimento
+
+RP2040-Zero → gerador PIO bifásico → driver compatível → BL3207 ou MN3207 → filtros e mixer. Começar com clock fixo, qualificar a célula, depois modular. Preservar BBDs raros até validar alimentação, driver e pinagem.
+
+## Status
+
+M0: documentação inicial. Nenhum circuito, firmware ou PCB é apresentado como implementado ou validado. Quantidades aproximadas e referências ainda pendentes estão marcadas. Licenciamento a critério do proprietário.
