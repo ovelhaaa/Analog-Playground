@@ -16,14 +16,14 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E10 | Multimode filter | LM13700/LM13600 | P1 | estabilidade, tracking, Q |
 | E11 | OTA/JFET phaser | CA3080, LM13700, JFETs | P1 | faixa CV, matching, feedback |
 | E12 | PLL guitar synth | CD4046 | P1 | aquisição e perda de lock |
-| E13 | Differential waveshaper | SL360C | P1 | pinagem, baixa VCEO, oscilação RF |
+| E13 | Differential waveshaper | SL360C/SL362C (identity pending) | P1 | pinagem, baixa VCEO, oscilação RF |
 | E14 | Polynomial waveshaper | MC1495 | P1 | offsets, escalonamento |
 | E15 | Frequency shifter | 2 multiplicadores, redes em quadratura | P2 | rejeição de banda lateral |
 | E16 | Ladder filter/phaser | CA3086 / CA3083 / CA3054 | P2 | matching, temperatura, disponibilidade |
-| E17 | Super Robot | HT8950 se confirmado | P2 | interface e clock específicos |
+| E17 | Super Robot | HT8950 | P2 | interface e clock específicos |
 | E18 | Glitch echo | LF398 + MN3205 | P2 | aliasing, ganho de feedback |
 | E19 | Compander caracterizado | NE570/571 | P1 | retificação, tempos, ruído |
-| E20 | Comparação de pares diferenciais | array NPN, SL360C, CA3080 | P1 | offset, THD, deriva, estabilidade |
+| E20 | Comparação de pares diferenciais | array NPN, SL360C/SL362C, CA3080 | P1 | offset, THD, deriva, estabilidade |
 | E21 | Conversor exponencial CV | CA3086 | P1 | compensação térmica, tracking |
 | E22 | Detector seletivo de tom | LM567/LMC567 | P1 | harmônicos; janela; tempo de aquisição |
 | E23 | Banco de triggers por registro | vários LM567/LMC567 + RP2040 | P2 | falsos disparos; interface lógica |
@@ -57,6 +57,7 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E51 | Parallel spectral CV | BA3830 + CD4051 / OTA | P1 | high impedance loading; reset; voltage scaling |
 | E52 | Tape preamp and EQ comparison | TDA1522 / TA7784 / LA3161 | P1 | equalization; bias; clipping |
 | E53 | Small amplifier lab | TDA7053 / TDA2822 / TDA1905 and others | P1 | thermal; BTL; load |
+| E54 | Dual Robot stereo / cascade | 2 x HT8950 | P1 | clock; mode transitions; output conditioning |
 
 Novos experimentos: [Metal Can Lab](METAL_CAN_LAB.md).
 
@@ -76,3 +77,5 @@ Detalhamento e critérios: [Tone detection, op amps and Plessey](VINTAGE_SIGNAL_
 - Spectral feedback: ring modulator ou sample & hold no feedback de um BBD, com limite de ganho e mute de segurança.
 - OTA multimode: usar as saídas de múltiplos polos em combinações ponderadas; começar com dois polos, depois quatro.
 - Ladder de transistores: começar com caracterização dos pares e um estágio, depois filtro ressonante e controle CV. Ver [arrays](TRANSISTOR_ARRAYS.md).
+
+- Dual Robot: [HT8950 research and experiments](HT8950_LAB.md).
