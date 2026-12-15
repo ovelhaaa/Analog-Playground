@@ -36,9 +36,11 @@ TA7063P, LA3161, BA301; use common buffered source, comparable closed-loop gains
 | 2SK304 | audio small-signal FET | exact manufacturer and pinout |
 | 2SK30 | buffer/switch | confirm suffix A/ATM or other |
 | 2SK42 | RF FET, experimental buffer | exact datasheet pending |
-| BF551 | unknown | reported as JFET but no reliable identification; check marking |
+| BF511 | RF N-JFET; buffer / VCR experiments | corrected by owner; catalog IDSS 2.5–7 mA; verify pinout |
 | MPF102 | vintage buffer / booster | broad spread; bias individually |
-| 2SK44 | previously reported | verify marking and datasheet |
+| 2SK44 | N-channel FET / RF | reported confirmed; exact datasheet pending |
+| 2SK40 | N-channel JFET / buffer | original datasheet pending |
+| 2N5458 | N-channel JFET / phaser, buffer | catalog IDSS 2–9 mA |
 
 References: [JFET design](https://sound-au.com/articles/jfet-design.htm), [BF245 onsemi](https://www.alldatasheet.com/html-pdf/172155/ONSEMI/BF245C/215/1/BF245C.html), [2SK170 Toshiba](https://www.alldatasheet.com/html-pdf/549078/TOSHIBA/2SK170/293/1/2SK170.html), [2SK117 Toshiba index](https://www.eserviceinfo.com/pdfjsviewer.php?fileid=149837), [2SK304](https://radio-hobby.org/uploads/datasheets/2sk/2sk304.pdf), [2SK42 catalog](https://www.radiomuseum.org/tubes/tube_2sk42.html). Values are catalog summaries, not measured stock.
 
@@ -53,3 +55,5 @@ Compare 2N5951/BF244/J201 and other confirmed N-JFETs in voltage-controlled resi
 ## E39 — JFET preamp and saturation
 
 Compare J201, BF245B/C, MPF102, 2SK117 and 2SK170 with individually chosen bias for comparable gain/headroom; test 9 V first where feasible, not same resistor network for all. Evaluate clean buffer, common source overdrive and cascaded gain stages. Use high-Z instrument source simulation and a second low-Z test source; level match audio. Preserve scarce devices until fixture verified.
+
+Updated stock and sources: [Metal Can Lab](METAL_CAN_LAB.md).
