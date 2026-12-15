@@ -22,3 +22,5 @@ Fontes: [CA3046 — Intersil](https://www.drtube.com/datasheets/ca3046.pdf), [LM
 4. Simular e prototipar um diferencial simples; medir antes de escalar para ladder ou realimentação ressonante.
 
 Status: ideia documentada; nenhum circuito dimensionado ou validado.
+
+Additional confirmed arrays: CA3054 (two differential cells with current-source transistors), CA3083 (five independent NPNs, two matched at 1 mA). See [Norton Audio Lab](NORTON_AUDIO_LAB.md). Different pinout/substrate requirements; no automatic interchange.
