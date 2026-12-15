@@ -36,9 +36,15 @@ Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC
 - [LA3161 page 1](https://www.alldatasheet.com/html-pdf/760512/ONSEMI/LA3161/215/1/LA3161.html).
 - [TA7063P catalog](https://www.radiomuseum.org/tubes/tube_ta7063p.html) and [BA301 catalog](https://www.radiomuseum.org/tubes/tube_ba301.html): full original schematics pending.
 - [JFET design](https://sound-au.com/articles/jfet-design.htm), [BF245](https://www.alldatasheet.com/html-pdf/172155/ONSEMI/BF245C/215/1/BF245C.html), [2SK170](https://www.alldatasheet.com/html-pdf/549078/TOSHIBA/2SK170/293/1/2SK170.html).
-- See [JFET and dynamics](JFET_AND_DYNAMICS.md) for individual references and qualification gaps. BF551 remains unidentified.
+- See [JFET and dynamics](JFET_AND_DYNAMICS.md) for individual references and qualification gaps. BF511 corrected by owner; see [NXP BF511](https://www.nxp.com/products/BF511).
 
 ## Germânio
 - [Germanium Lab](GERMANIUM_LAB.md): referências históricas por modelo e pendências de identificação.
 - [Small Bear Fuzz Face FAQ](https://diy.smallbearelec.com/HowTos/FuzzFaceFAQ/FFFAQ.htm) — seleção por ganho e fuga.
 - [Aion Radian](https://aionfx.com/app/files/docs/radian_documentation.pdf) — seleção de transistores para Rangemaster.
+
+## Metal Can Lab
+- [RCA 1975 Databook, File 785](https://bitsavers.trailing-edge.com/components/rca/_dataBooks/1975_RCA_Linear_Integrated_Circuits.pdf#page=37) — CA307S text consulted; screenshot unavailable.
+- [RTC engineer guide 1986](https://retronik.silicium.org/DOCUMENTS/Composants/RTC/1986_RTC_Guide_Ingenieur.pdf#page=88) — historical BCY58 gain groups.
+- [NXP BF511](https://www.nxp.com/products/BF511); [Central 2N5458](https://www.mouser.com/datasheet/2/68/get_document-1518584.pdf).
+- [Metal Can Lab](METAL_CAN_LAB.md) — per-device sources and identification backlog.
