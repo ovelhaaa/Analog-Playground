@@ -10,7 +10,7 @@ Laboratório de efeitos e síntese analógica baseado em componentes disponívei
 - [Catálogo de experimentos](docs/EXPERIMENTS.md) — ideias, dependências e prioridade.
 - [Arquitetura modular](docs/ARCHITECTURE.md) — áudio, alimentação, clocks e CV.
 - [Roadmap](docs/ROADMAP.md) — etapas verificáveis.
-- [SL360C](docs/SL360C.md) — referência e possíveis aplicações.
+- [SL360C / SL362C](docs/SL360C.md) — comparação e identificação pendente.
 - [Arrays de transistores](docs/TRANSISTOR_ARRAYS.md) — identificação e propostas de experimentos.
 - [Detectores de tom, operacionais vintage e SL525C](docs/VINTAGE_SIGNAL_ICs.md) — pesquisa e experimentos E22–E27.
 - [Controle espectral e EQ analógico](docs/SPECTRAL_CONTROL.md) — experimentos E28–E32.
@@ -18,6 +18,7 @@ Laboratório de efeitos e síntese analógica baseado em componentes disponívei
 - [Germanium Lab](docs/GERMANIUM_LAB.md) — E40–E44, caracterização, fuzz, booster e modelagem física.
 - [Metal Can Lab](docs/METAL_CAN_LAB.md) — E45–E47, silício vintage, germânios adicionais, CA307S.
 - [Norton & Vintage Audio Lab](docs/NORTON_AUDIO_LAB.md) — E48–E53, arrays, Norton, BA3830 e amplificadores.
+- [Dual Robot — HT8950](docs/HT8950_LAB.md) — E17/E54, processamento lo-fi e controle digital.
 - [Referências](docs/REFERENCES.md) — documentação a consultar.
 - [Firmware: M1](firmware/README.md) — especificação do gerador de clocks.
 - [Hardware](hardware/README.md) — critérios de projeto de células analógicas.
