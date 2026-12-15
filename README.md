@@ -16,6 +16,7 @@ Laboratório de efeitos e síntese analógica baseado em componentes disponívei
 - [Controle espectral e EQ analógico](docs/SPECTRAL_CONTROL.md) — experimentos E28–E32.
 - [Dinâmica vintage e JFET Lab](docs/JFET_AND_DYNAMICS.md) — E33–E39, caracterização e comparação de circuitos.
 - [Germanium Lab](docs/GERMANIUM_LAB.md) — E40–E44, caracterização, fuzz, booster e modelagem física.
+- [Metal Can Lab](docs/METAL_CAN_LAB.md) — E45–E47, silício vintage, germânios adicionais, CA307S.
 - [Referências](docs/REFERENCES.md) — documentação a consultar.
 - [Firmware: M1](firmware/README.md) — especificação do gerador de clocks.
 - [Hardware](hardware/README.md) — critérios de projeto de células analógicas.
