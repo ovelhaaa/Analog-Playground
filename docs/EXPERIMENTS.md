@@ -48,6 +48,11 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E42 | Fuzz selection and bias lab | Ge NPN/PNP | P1 | matching; leakage; thermal drift |
 | E43 | Programmable germanium bias | Ge BJT + DAC/CV | P2 | DC transients; safe bias |
 | E44 | Germanium physical modeling | measured curves + DSP | P2 | parameter identifiability; validation |
+| E45 | Metal-can silicon fuzz comparison | BC107/108/109; BCY58IX; 2N2369 | P1 | individual gain; bias; RF oscillation |
+| E46 | Hybrid Ge/Si fuzz | Ge NPN or PNP + same-polarity Si | P1 | VBE mismatch; bias; thermal drift |
+| E47 | Vintage op amp comparison | CA307S / LM301 / CA3130 | P1 | different compensation; supply; stability |
+
+Novos experimentos: [Metal Can Lab](METAL_CAN_LAB.md).
 
 Novos experimentos: [Germanium Lab](GERMANIUM_LAB.md).
 
