@@ -29,3 +29,11 @@ Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC
 - [MSGEQ7, MSI maio 2011](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/MSGEQ7_5-11.pdf) — ficha e diagrama de timing consultados.
 - [ROHM BA3834S/F](https://dtsheet.com/doc/205901/rohm-ba3834s) — alternativa de detector espectral, identidade pendente.
 - [LA3600, Sanyo ENN1513D](https://radio-hobby.org/uploads/datasheets/la/la3600.pdf) — características e esquema de aplicação conferidos nas páginas 2 e 4.
+
+## Dinâmica e JFETs
+- [TI LM1894 and AN-390/AN-386](https://www.ti.com/product/LM1894).
+- [AN6291 Panasonic](https://www.alldatasheet.com/datasheet-pdf/pdf/13390/PANASONIC/AN6291.html).
+- [LA3161 page 1](https://www.alldatasheet.com/html-pdf/760512/ONSEMI/LA3161/215/1/LA3161.html).
+- [TA7063P catalog](https://www.radiomuseum.org/tubes/tube_ta7063p.html) and [BA301 catalog](https://www.radiomuseum.org/tubes/tube_ba301.html): full original schematics pending.
+- [JFET design](https://sound-au.com/articles/jfet-design.htm), [BF245](https://www.alldatasheet.com/html-pdf/172155/ONSEMI/BF245C/215/1/BF245C.html), [2SK170](https://www.alldatasheet.com/html-pdf/549078/TOSHIBA/2SK170/293/1/2SK170.html).
+- See [JFET and dynamics](JFET_AND_DYNAMICS.md) for individual references and qualification gaps. BF551 remains unidentified.
