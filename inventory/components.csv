@@ -64,7 +64,7 @@ BC107,Si BJT NPN,,metal can,reported; grade pending,booster; preamp
 BC108,Si BJT NPN,,metal can,reported; grade pending,silicon fuzz
 BC109,Si BJT NPN,,metal can,reported; grade pending,low noise preamp; fuzz
 BCY58IX,Si BJT NPN,,metal can,reported; grade IX,preamp; fuzz
-PAM600x (probable PAM6003),probable Si BJT NPN,,metal can; gold-colored leads,owner corrected marking; final digit unreadable; candidate Philco PAM6003 TO-5,audio driver; output stage; buffer experiments
+PAM6003,Si BJT NPN,at least 2,metal can; gold-colored leads,marking confirmed by owner; Philco TO-5 catalog; original datasheet and pinout pending,audio driver; output stage; buffer experiments
 2SA202,Ge BJT PNP,,,reported,booster; fuzz
 3AX31B,Ge BJT PNP,,,reported; primary datasheet pending,fuzz; booster
 2SB77,Ge BJT PNP,,,reported; suffix pending,fuzz; driver
