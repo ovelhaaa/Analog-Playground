@@ -1,0 +1,36 @@
+# Catálogo de experimentos
+
+Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro ciclo; P1 = após blocos básicos; P2 = investigação avançada.
+
+| ID | Experimento | Componentes | Prioridade | Principal risco |
+|---|---|---|---|---|
+| E01 | Clock BBD universal | RP2040-Zero | P0 | atualizações sem glitches, temporização |
+| E02 | Chorus mono | BL3207/MN3207 | P0 | bias, clock feedthrough, filtros |
+| E03 | VCA / mixer CV | LM13700 | P0 | corrente Iabc, headroom, distorção |
+| E04 | Ring mod programável | MC1496, XR2206 ou DAC | P1 | carrier bleed, nível diferencial |
+| E05 | Sample-rate reducer analógico | LF398 | P1 | aquisição, droop, hold capacitor |
+| E06 | Dual BBD / Dimension-inspired | 2 x MN3207 | P1 | relação de fase, compatibilidade mono |
+| E07 | Triple ensemble | 3 x MN3207/BL3207 | P1 | clocks simultâneos, mix, fase |
+| E08 | TDA1022 flanger / through-zero | 2 x TDA1022 | P1 | driver e referência de tensão |
+| E09 | Delay multitap Hydra-inspired | 2–4 x MN3205, NE570/571 | P2 | ruído cumulativo, headroom, filtros |
+| E10 | Multimode filter | LM13700/LM13600 | P1 | estabilidade, tracking, Q |
+| E11 | OTA/JFET phaser | CA3080, LM13700, JFETs | P1 | faixa CV, matching, feedback |
+| E12 | PLL guitar synth | CD4046 | P1 | aquisição e perda de lock |
+| E13 | Differential waveshaper | SL360C | P1 | pinagem, baixa VCEO, oscilação RF |
+| E14 | Polynomial waveshaper | MC1495 | P1 | offsets, escalonamento |
+| E15 | Frequency shifter | 2 multiplicadores, redes em quadratura | P2 | rejeição de banda lateral |
+| E16 | Ladder filter/phaser | arrays NPN a identificar | P2 | matching, temperatura, disponibilidade |
+| E17 | Super Robot | HT8950 se confirmado | P2 | interface e clock específicos |
+| E18 | Glitch echo | LF398 + MN3205 | P2 | aliasing, ganho de feedback |
+| E19 | Compander caracterizado | NE570/571 | P1 | retificação, tempos, ruído |
+| E20 | Comparação de pares diferenciais | array NPN, SL360C, CA3080 | P1 | offset, THD, deriva, estabilidade |
+| E21 | Conversor exponencial CV | array NPN a identificar | P1 | compensação térmica, tracking |
+
+## Combinações
+
+- Hydra analógico: MN3205 em cascata, taps com buffers e filtros, mixer e feedback selecionável. Quatro CIs a 20,48 kHz dão cerca de 400 ms nominais, assumindo a convenção de clock por fase e 4096 estágios por CI. Não pressupõe companding ideal em todos os taps: estudar cada percurso.
+- Ensemble para P4my: três linhas, LFO lento e rápido em fases distribuídas, mix estéreo ajustável. Comparar compatibilidade mono.
+- Through-zero: uma referência atrasada e uma linha modulada que cruza o atraso de referência; testar cancelamento e polaridade. Não confundir dry direto com referência atrasada.
+- Spectral feedback: ring modulator ou sample & hold no feedback de um BBD, com limite de ganho e mute de segurança.
+- OTA multimode: usar as saídas de múltiplos polos em combinações ponderadas; começar com dois polos, depois quatro.
+- Ladder de transistores: começar com caracterização dos pares e um estágio, depois filtro ressonante e controle CV. Ver [arrays](TRANSISTOR_ARRAYS.md).

@@ -1,0 +1,18 @@
+# Referências e trilhas de pesquisa
+
+Fontes consultadas:
+- [Plessey Telecom IC Handbook (1980)](https://www.bitsavers.org/components/plessey/1980_Plessey_Telecom_IC_Handbook.pdf#page=138), SL360C, páginas impressas 137–138. Texto disponível; imagem de pinagem pendente.
+- [CA3045/CA3046 — Intersil](https://www.drtube.com/datasheets/ca3046.pdf), descrição textual da topologia.
+- [LM3045/LM3046/LM3086 — National Semiconductor](https://s3.amazonaws.com/snapeda/datasheet/CA3046_STMicroelectronics.pdf), conferir fabricante e revisão na cópia antes de usar pinagem.
+- [CA3046 — Intersil, página 1](https://www.alldatasheetpt.com/html-pdf/176939/INTERSIL/CA3046/383/1/CA3046.html), descrição e conexão do substrato.
+
+Referências candidatas de conversas anteriores (revisar antes de copiar circuitos):
+- [Analog FX — BBD experiments](https://www.scaprile.com/oldsite/fxa.html).
+- [Chip Parade](https://www.muzines.co.uk/articles/chip-parade/3298).
+- [Yusynth Ring Modulator](https://yusynth.net/Modular/EN/RINGMOD/index.html).
+- [Electric Druid — pole mixing filters](https://electricdruid.net/multimode-filters-part-2-pole-mixing-filters/).
+- [Electric Druid — LM13700 VCA](https://electricdruid.net/design-a-eurorack-vintage-vca-with-the-lm13700/).
+- [Jürgen Haible — Tau](https://jhaible.com/legacy/tau/jh_tau.html).
+- [RP2040 documentation](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html).
+
+Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC4427A, LM13700, MC1495/1496, LF398, HT8950 (se confirmado), arrays (marcação exata). Registrar revisão, página, parâmetros e condições de teste. Preferir links a redistribuir material protegido.

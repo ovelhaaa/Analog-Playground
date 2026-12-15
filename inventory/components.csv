@@ -1,0 +1,23 @@
+part,family,quantity,package,status,applications
+TDA1022,BBD,2,,reported,flanger; through-zero; chorus
+MN3205,BBD,~5,special DIP-8,reported,delay; multitap
+MN3207 / BL3207,BBD,~6-7 combined,,reported,chorus; ensemble; modulation
+NE570 / NE571,compander,,SMD and PTH,exact markings pending,noise reduction; dynamics
+RP2040-Zero,MCU,multiple,module,reported,PIO clock; modulation; CV
+CA3080,OTA,,,reported,VCA; filter; phaser
+LM3080,OTA,,,reported,VCA; filter; phaser
+LM13600,dual OTA,,,reported,VCA; filter; phaser
+LM13700,dual OTA,,,reported,VCA; filter; phaser
+MC1495,multiplier,,,reported,ring mod; waveshaper; VCA
+MC1496,balanced modulator,,,reported,ring mod; frequency shifter
+LF398,sample and hold,,,reported,sample rate reduction; CV
+XR2206,function generator,,,reported,carrier; oscillator
+CD4046,PLL,,,reported,guitar synth; tracking oscillator
+CD40106,Schmitt inverter,,,reported,oscillator; shaping
+CD4093,Schmitt NAND,,,reported,oscillator; logic
+CD4051,analog multiplexer,,,reported,routing; CV sequencing
+MAX1044,charge pump,,,reported,negative rail; check current budget
+SL360C,matched NPN pair,,metal can,reported; catalog designation verified,differential waveshaper; exponential converter
+Unknown DIP-14 transistor arrays,transistor array,,DIP-14,markings pending; some with differential pair; possible CA3046/LM3046/LM3086,ladder; current mirrors; waveshaper
+DBA Robot IC,voice processor,,,probable HT8950; confirm marking,pitch; robotization
+2SK117 / 2SK44 / 2SK304 / 2N5951,JFET,,,previously reported,phaser; tremolo; buffer
