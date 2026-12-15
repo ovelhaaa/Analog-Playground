@@ -37,3 +37,8 @@ Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC
 - [TA7063P catalog](https://www.radiomuseum.org/tubes/tube_ta7063p.html) and [BA301 catalog](https://www.radiomuseum.org/tubes/tube_ba301.html): full original schematics pending.
 - [JFET design](https://sound-au.com/articles/jfet-design.htm), [BF245](https://www.alldatasheet.com/html-pdf/172155/ONSEMI/BF245C/215/1/BF245C.html), [2SK170](https://www.alldatasheet.com/html-pdf/549078/TOSHIBA/2SK170/293/1/2SK170.html).
 - See [JFET and dynamics](JFET_AND_DYNAMICS.md) for individual references and qualification gaps. BF551 remains unidentified.
+
+## Germânio
+- [Germanium Lab](GERMANIUM_LAB.md): referências históricas por modelo e pendências de identificação.
+- [Small Bear Fuzz Face FAQ](https://diy.smallbearelec.com/HowTos/FuzzFaceFAQ/FFFAQ.htm) — seleção por ganho e fuga.
+- [Aion Radian](https://aionfx.com/app/files/docs/radian_documentation.pdf) — seleção de transistores para Rangemaster.
