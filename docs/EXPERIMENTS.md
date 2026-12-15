@@ -19,7 +19,7 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E13 | Differential waveshaper | SL360C | P1 | pinagem, baixa VCEO, oscilação RF |
 | E14 | Polynomial waveshaper | MC1495 | P1 | offsets, escalonamento |
 | E15 | Frequency shifter | 2 multiplicadores, redes em quadratura | P2 | rejeição de banda lateral |
-| E16 | Ladder filter/phaser | CA3086 e outros arrays a identificar | P2 | matching, temperatura, disponibilidade |
+| E16 | Ladder filter/phaser | CA3086 / CA3083 / CA3054 | P2 | matching, temperatura, disponibilidade |
 | E17 | Super Robot | HT8950 se confirmado | P2 | interface e clock específicos |
 | E18 | Glitch echo | LF398 + MN3205 | P2 | aliasing, ganho de feedback |
 | E19 | Compander caracterizado | NE570/571 | P1 | retificação, tempos, ruído |
@@ -31,7 +31,7 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E25 | Slew-rate / clipping lab | LM301, confirmar variante | P1 | estabilidade; compensação |
 | E26 | Detector com portadora RF | possível SL525C | P2 | identidade; ganho; demodulação; layout |
 | E27 | Delay com feedback seletivo por nota | LM567 + LM13700 + BBD | P2 | falsos disparos; ganho de loop |
-| E28 | Detector espectral por bandas | CI a identificar; MSGEQ7/BA383x candidatos | P1 | offset; interface; timing |
+| E28 | Detector espectral por bandas | BA3830; suffix pending | P1 | offset; interface; timing |
 | E29 | Spectral Modulation Engine | detector espectral + RP2040 | P1 | calibração; CV; falsos triggers |
 | E30 | EQ analógico de cinco bandas | LA3600 | P1 | headroom; Q; ruído |
 | E31 | EQ analógico programável | LA3600 + controle resistivo | P2 | limites dos digipots; transientes |
@@ -51,6 +51,12 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E45 | Metal-can silicon fuzz comparison | BC107/108/109; BCY58IX; 2N2369 | P1 | individual gain; bias; RF oscillation |
 | E46 | Hybrid Ge/Si fuzz | Ge NPN or PNP + same-polarity Si | P1 | VBE mismatch; bias; thermal drift |
 | E47 | Vintage op amp comparison | CA307S / LM301 / CA3130 | P1 | different compensation; supply; stability |
+| E48 | Dual differential waveshaper | CA3054 / CA3083 | P1 | current bias; substrate; stability |
+| E49 | Norton waveshaper and function generator | LM3900 | P1 | input currents; calibration |
+| E50 | Programmable Norton filter | LM359 | P1 | compensation; RF stability |
+| E51 | Parallel spectral CV | BA3830 + CD4051 / OTA | P1 | high impedance loading; reset; voltage scaling |
+| E52 | Tape preamp and EQ comparison | TDA1522 / TA7784 / LA3161 | P1 | equalization; bias; clipping |
+| E53 | Small amplifier lab | TDA7053 / TDA2822 / TDA1905 and others | P1 | thermal; BTL; load |
 
 Novos experimentos: [Metal Can Lab](METAL_CAN_LAB.md).
 
