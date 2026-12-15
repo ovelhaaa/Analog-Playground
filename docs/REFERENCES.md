@@ -15,7 +15,7 @@ Referências candidatas de conversas anteriores (revisar antes de copiar circuit
 - [Jürgen Haible — Tau](https://jhaible.com/legacy/tau/jh_tau.html).
 - [RP2040 documentation](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html).
 
-Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC4427A, LM13700, MC1495/1496, LF398, HT8950 (se confirmado), arrays (marcação exata). Registrar revisão, página, parâmetros e condições de teste. Preferir links a redistribuir material protegido.
+Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC4427A, LM13700, MC1495/1496, LF398, HT8950 (ficha disponível; circuito pendente), arrays (marcação exata). Registrar revisão, página, parâmetros e condições de teste. Preferir links a redistribuir material protegido.
 
 ## Novas referências (texto e fichas de produto consultados)
 - [Plessey Radar and Radio Communications IC Handbook (1980)](https://manuals.plus/m/812a06dd9796180ebed526dcf07ed4092005f15c3081f64d5d3c3905b2d48baa), seção SL525C; pinagem e marcação física pendentes.
@@ -53,3 +53,6 @@ Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC
 - [LM3900 TI](https://www.ti.com/product/LM3900), [LM359 TI](https://www.ti.com/product/LM359), [CA3054](https://www.alldatasheet.com/html-pdf/66311/INTERSIL/CA3054/320/1/CA3054.html), [CA3083](https://www.alldatasheet.com/html-pdf/66317/INTERSIL/CA3083/320/1/CA3083.html).
 - [BA3830S ROHM](https://media.digikey.com/pdf/Data%20Sheets/Rohm%20PDFs/BA3830S.pdf) — block diagram and electrical table checked visually.
 - [Norton Audio Lab](NORTON_AUDIO_LAB.md) — individual references and qualification gaps.
+
+- [Plessey SL362C, pp. 139–140](https://bitsavers.trailing-edge.com/components/plessey/1980_Plessey_Telecom_IC_Handbook.pdf#page=140): text verified, pinout screenshot unavailable.
+- [Holtek HT8950/HT8950A rev. 1.10](https://cdn.sparkfun.com/assets/b/8/3/8/0/8950v110.pdf): mode table visually verified.
