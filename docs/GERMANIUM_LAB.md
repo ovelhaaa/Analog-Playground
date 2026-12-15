@@ -40,3 +40,5 @@ Use raw curves from E40 and circuit measurements E41/E42 to fit Ebers-Moll/Gumme
 ## Additional stock
 
 Eleven further reported Ge types (2SA202, 3AX31B, 2SB77, 2SB54, 2SB175, 2SB171, 2SB173, 2SB186, 3BX31B, 2SA12, MP38) are described in [Metal Can Lab](METAL_CAN_LAB.md). E46 adds controlled Ge/Si hybrid fuzz comparison. Identification and measurements remain pending.
+
+MP11 added: Soviet NPN Ge low-power AF transistor, [catalog](https://www.radiomuseum.org/tubes/tube_mp11.html); suffix and limits pending. Use existing E40–E46 experiments.
