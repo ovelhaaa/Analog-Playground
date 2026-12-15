@@ -43,6 +43,13 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E37 | JFET characterization fixture | RP2040 + DAC/ADC | P1 | precision; negative gate bias |
 | E38 | Matched JFET phaser | 2N5951 / BF244 / measured sets | P1 | matching; VCR linearity |
 | E39 | JFET preamp and saturation | J201 / BF245 / MPF102 / 2SK117 / 2SK170 | P1 | individual bias; headroom |
+| E40 | Germanium characterization fixture | RP2040 + DAC/ADC + Ge BJTs | P1 | leakage; temperature; polarity |
+| E41 | Rangemaster component profiles | OC42 / 2SA101/102 / Ge BJTs | P1 | bias; source impedance |
+| E42 | Fuzz selection and bias lab | Ge NPN/PNP | P1 | matching; leakage; thermal drift |
+| E43 | Programmable germanium bias | Ge BJT + DAC/CV | P2 | DC transients; safe bias |
+| E44 | Germanium physical modeling | measured curves + DSP | P2 | parameter identifiability; validation |
+
+Novos experimentos: [Germanium Lab](GERMANIUM_LAB.md).
 
 Novos experimentos: [Vintage audio ICs and JFET Lab](JFET_AND_DYNAMICS.md).
 
