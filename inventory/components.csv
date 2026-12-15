@@ -26,3 +26,6 @@ LM567,tone decoder PLL,multiple,including metal can,reported; suffix pending,fre
 LMC567,CMOS tone decoder PLL,multiple,,reported,low-power tone detection; triggers
 LM301,op amp,multiple,metal can,reported; suffix pending,compensation experiments; clipping
 CA3130,BiMOS op amp,multiple,metal can,reported,high impedance buffer; envelope hold
+LA3600,graphic EQ,,DIP-16,reported; quantity pending,5-band mono EQ; feedback shaping
+Unknown spectrum analyzer IC,spectral detector,,,reported; candidate MSGEQ7 or BA383x; marking pending,spectral modulation; band envelopes
+AN / TA / BA audio ICs,mixed audio ICs,multiple,,reported; exact codes pending,preamps; dynamics; filters; routing pending identification
