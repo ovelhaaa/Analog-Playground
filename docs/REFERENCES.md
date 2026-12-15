@@ -16,3 +16,11 @@ Referências candidatas de conversas anteriores (revisar antes de copiar circuit
 - [RP2040 documentation](https://www.raspberrypi.com/documentation/microcontrollers/rp2040.html).
 
 Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC4427A, LM13700, MC1495/1496, LF398, HT8950 (se confirmado), arrays (marcação exata). Registrar revisão, página, parâmetros e condições de teste. Preferir links a redistribuir material protegido.
+
+## Novas referências (texto e fichas de produto consultados)
+- [Plessey Radar and Radio Communications IC Handbook (1980)](https://manuals.plus/m/812a06dd9796180ebed526dcf07ed4092005f15c3081f64d5d3c3905b2d48baa), seção SL525C; pinagem e marcação física pendentes.
+- [TI LM567C](https://www.ti.com/product/LM567C).
+- [TI LMC567](https://www.ti.com/product/LMC567).
+- [Intersil CA3086](https://www.alldatasheet.net/html-pdf/88768/INTERSIL/CA3086/320/1/CA3086.html).
+- [TI LM301A](https://www.ti.com/product/LM301A-N-MIL), confirmar variante do estoque.
+- [Renesas CA3130](https://www.renesas.com/en/products/ca3130).

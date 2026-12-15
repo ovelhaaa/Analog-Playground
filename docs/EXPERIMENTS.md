@@ -19,12 +19,21 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E13 | Differential waveshaper | SL360C | P1 | pinagem, baixa VCEO, oscilação RF |
 | E14 | Polynomial waveshaper | MC1495 | P1 | offsets, escalonamento |
 | E15 | Frequency shifter | 2 multiplicadores, redes em quadratura | P2 | rejeição de banda lateral |
-| E16 | Ladder filter/phaser | arrays NPN a identificar | P2 | matching, temperatura, disponibilidade |
+| E16 | Ladder filter/phaser | CA3086 e outros arrays a identificar | P2 | matching, temperatura, disponibilidade |
 | E17 | Super Robot | HT8950 se confirmado | P2 | interface e clock específicos |
 | E18 | Glitch echo | LF398 + MN3205 | P2 | aliasing, ganho de feedback |
 | E19 | Compander caracterizado | NE570/571 | P1 | retificação, tempos, ruído |
 | E20 | Comparação de pares diferenciais | array NPN, SL360C, CA3080 | P1 | offset, THD, deriva, estabilidade |
-| E21 | Conversor exponencial CV | array NPN a identificar | P1 | compensação térmica, tracking |
+| E21 | Conversor exponencial CV | CA3086 | P1 | compensação térmica, tracking |
+
+| E22 | Detector seletivo de tom | LM567/LMC567 | P1 | harmônicos; janela; tempo de aquisição |
+| E23 | Banco de triggers por registro | vários LM567/LMC567 + RP2040 | P2 | falsos disparos; interface lógica |
+| E24 | Buffer de alta impedância / envelope hold | CA3130, LF398 | P1 | fuga; compensação; alimentação |
+| E25 | Slew-rate / clipping lab | LM301, confirmar variante | P1 | estabilidade; compensação |
+| E26 | Detector com portadora RF | possível SL525C | P2 | identidade; ganho; demodulação; layout |
+| E27 | Delay com feedback seletivo por nota | LM567 + LM13700 + BBD | P2 | falsos disparos; ganho de loop |
+
+Detalhamento e critérios: [Tone detection, op amps and Plessey](VINTAGE_SIGNAL_ICs.md).
 
 ## Combinações
 

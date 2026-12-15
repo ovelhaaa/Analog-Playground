@@ -18,6 +18,11 @@ CD4093,Schmitt NAND,,,reported,oscillator; logic
 CD4051,analog multiplexer,,,reported,routing; CV sequencing
 MAX1044,charge pump,,,reported,negative rail; check current budget
 SL360C,matched NPN pair,,metal can,reported; catalog designation verified,differential waveshaper; exponential converter
-Unknown DIP-14 transistor arrays,transistor array,,DIP-14,markings pending; some with differential pair; possible CA3046/LM3046/LM3086,ladder; current mirrors; waveshaper
+CA3086,transistor array,,DIP-14,reported confirmed; other arrays may remain unidentified,ladder; current mirrors; waveshaper
 DBA Robot IC,voice processor,,,probable HT8950; confirm marking,pitch; robotization
 2SK117 / 2SK44 / 2SK304 / 2N5951,JFET,,,previously reported,phaser; tremolo; buffer
+SL525C (possible SLC525 marking),RF IF amplifier,,,tentative identification; verify physical marking,carrier-based detector; experimental dynamics
+LM567,tone decoder PLL,multiple,including metal can,reported; suffix pending,frequency-selective triggers
+LMC567,CMOS tone decoder PLL,multiple,,reported,low-power tone detection; triggers
+LM301,op amp,multiple,metal can,reported; suffix pending,compensation experiments; clipping
+CA3130,BiMOS op amp,multiple,metal can,reported,high impedance buffer; envelope hold

@@ -2,7 +2,7 @@
 
 ## Estoque
 
-Relato: CIs DIP-14 com transistores individuais e um par diferencial interno. CA3046, LM3046, CA3045 e LM3086/CA3086 são candidatos, não identificações confirmadas. Não duplicar quantidades dos arrays anteriormente relatados até conferir marcações. O CA3046 possui cinco NPN monolíticos, dois com emissores conectados internamente formando par diferencial e três transistores individuais. O substrato comum favorece acompanhamento térmico, mas não garante matching perfeito.
+Atualização: o proprietário confirmou CA3086; outros arrays ainda podem existir, mas não serão contabilizados separadamente sem identificação. O CA3086 contém cinco NPN, três independentes e dois com emissores comuns. Substrato no pino 13; VCEO absoluto de 15 V por transistor e tensão coletor-substrato absoluta de 20 V na ficha Intersil. Não assumir que uma alimentação bipolar respeita esses limites. [Datasheet CA3086 — Intersil](https://www.alldatasheet.net/html-pdf/88768/INTERSIL/CA3086/320/1/CA3086.html). O CA3046 possui cinco NPN monolíticos, dois com emissores conectados internamente formando par diferencial e três transistores individuais. O substrato comum favorece acompanhamento térmico, mas não garante matching perfeito.
 
 Fontes: [CA3046 — Intersil](https://www.drtube.com/datasheets/ca3046.pdf), [LM3045/LM3046/LM3086](https://s3.amazonaws.com/snapeda/datasheet/CA3046_STMicroelectronics.pdf). Descrição textual consultada; verificar diagramas e limites na revisão correspondente ao CI físico.
 

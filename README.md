@@ -12,6 +12,7 @@ Laboratório de efeitos e síntese analógica baseado em componentes disponívei
 - [Roadmap](docs/ROADMAP.md) — etapas verificáveis.
 - [SL360C](docs/SL360C.md) — referência e possíveis aplicações.
 - [Arrays de transistores](docs/TRANSISTOR_ARRAYS.md) — identificação e propostas de experimentos.
+- [Detectores de tom, operacionais vintage e SL525C](docs/VINTAGE_SIGNAL_ICs.md) — pesquisa e experimentos E22–E27.
 - [Referências](docs/REFERENCES.md) — documentação a consultar.
 - [Firmware: M1](firmware/README.md) — especificação do gerador de clocks.
 - [Hardware](hardware/README.md) — critérios de projeto de células analógicas.
