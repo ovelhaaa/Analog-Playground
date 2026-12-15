@@ -24,3 +24,8 @@ Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC
 - [Intersil CA3086](https://www.alldatasheet.net/html-pdf/88768/INTERSIL/CA3086/320/1/CA3086.html).
 - [TI LM301A](https://www.ti.com/product/LM301A-N-MIL), confirmar variante do estoque.
 - [Renesas CA3130](https://www.renesas.com/en/products/ca3130).
+
+## Análise espectral e EQ
+- [MSGEQ7, MSI maio 2011](https://cdn.sparkfun.com/datasheets/Dev/Arduino/Shields/MSGEQ7_5-11.pdf) — ficha e diagrama de timing consultados.
+- [ROHM BA3834S/F](https://dtsheet.com/doc/205901/rohm-ba3834s) — alternativa de detector espectral, identidade pendente.
+- [LA3600, Sanyo ENN1513D](https://radio-hobby.org/uploads/datasheets/la/la3600.pdf) — características e esquema de aplicação conferidos nas páginas 2 e 4.
