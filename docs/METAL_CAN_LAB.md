@@ -14,7 +14,7 @@ Original [RCA Linear Integrated Circuits Databook 1975, File 785, printed pp. 35
 | 2N2904 / 2N2905 / 2N2907 | PNP | drivers, complementary stages, PNP fuzz |
 | BC107 / BC108 / BC109 | NPN | classic booster and silicon fuzz; sort by gain |
 | BCY58IX | NPN | high gain preamp/fuzz; historical grade IX 250–460 under specified catalog conditions |
-| PAM300 (?) | unknown | photograph complete marking, logo, number of leads and package; no reliable identification |
+| PAM600x (probably PAM6003) | likely NPN silicon | Philco audio driver/output candidate; final digit and pinout pending |
 
 References: [Central 2N2904/2905](https://www.mouser.com/datasheet/2/68/2n2904-5a-15195.pdf), [2N series historical table](https://www.futurlec.com/TransGenSpec2N.shtml), [RTC engineer guide 1986 p. 88](https://retronik.silicium.org/DOCUMENTS/Composants/RTC/1986_RTC_Guide_Ingenieur.pdf#page=88), [Fuzz Central silicon Fuzz Face](https://fuzzcentral.ssguitar.com/fuzzface.php/fuzzface.php). Verify can/tab/pin connections: do not assume identical pinouts or that case is electrically isolated.
 
@@ -42,4 +42,4 @@ Compare CA307S (internal compensation), LM301 (external compensation per variant
 
 ## Identification backlog
 
-PAM300: unknown. Request photograph with logo, all markings, tab, number of pins and dimensions. Do not apply power until type and pinout resolved.
+PAM600x: owner corrected the marking and describes a larger metal can with gold-colored leads. Strong candidate PAM6003, Philco, NPN silicon, TO-5, complementary PBM6003. A historical [component table](https://es.passeidireto.com/arquivo/190080103/radiotecnico-e-tv-pb-e-a-cores-06) lists 25 V VCEO, 800 mA collector current, 800 mW dissipation, 150 MHz transition frequency and gain 40 (test conditions not recovered; verify original before design). A [Philco substitution table](https://pt.scribd.com/document/352539793/Philco-Equivalencia-de-Transistores-Diodos-CI-s-1998-1) lists PAM6003 for audio output and BD135 among substitutes; this does not establish pin compatibility. Candidate roles: emitter follower, discrete headphone driver with suitable output stage, small class-AB amp if a complementary part is found, or comparative clipping test. Final digit, manufacturer logo and physical pinout remain unconfirmed. Photograph under oblique light; verify junctions with diode mode before powering. Do not use catalog maxima as operating targets.
