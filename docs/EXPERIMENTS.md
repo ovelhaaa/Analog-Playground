@@ -25,13 +25,19 @@ Cada item é uma hipótese de projeto, não um circuito validado. P0 = primeiro 
 | E19 | Compander caracterizado | NE570/571 | P1 | retificação, tempos, ruído |
 | E20 | Comparação de pares diferenciais | array NPN, SL360C, CA3080 | P1 | offset, THD, deriva, estabilidade |
 | E21 | Conversor exponencial CV | CA3086 | P1 | compensação térmica, tracking |
-
 | E22 | Detector seletivo de tom | LM567/LMC567 | P1 | harmônicos; janela; tempo de aquisição |
 | E23 | Banco de triggers por registro | vários LM567/LMC567 + RP2040 | P2 | falsos disparos; interface lógica |
 | E24 | Buffer de alta impedância / envelope hold | CA3130, LF398 | P1 | fuga; compensação; alimentação |
 | E25 | Slew-rate / clipping lab | LM301, confirmar variante | P1 | estabilidade; compensação |
 | E26 | Detector com portadora RF | possível SL525C | P2 | identidade; ganho; demodulação; layout |
 | E27 | Delay com feedback seletivo por nota | LM567 + LM13700 + BBD | P2 | falsos disparos; ganho de loop |
+| E28 | Detector espectral por bandas | CI a identificar; MSGEQ7/BA383x candidatos | P1 | offset; interface; timing |
+| E29 | Spectral Modulation Engine | detector espectral + RP2040 | P1 | calibração; CV; falsos triggers |
+| E30 | EQ analógico de cinco bandas | LA3600 | P1 | headroom; Q; ruído |
+| E31 | EQ analógico programável | LA3600 + controle resistivo | P2 | limites dos digipots; transientes |
+| E32 | Feedback espectral de delay | LA3600 + MN3205 + LM13700 | P2 | estabilidade da malha |
+
+Novos experimentos: [Spectral sensing and analog EQ](SPECTRAL_CONTROL.md).
 
 Detalhamento e critérios: [Tone detection, op amps and Plessey](VINTAGE_SIGNAL_ICs.md).
 
