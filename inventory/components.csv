@@ -46,3 +46,13 @@ J201,JFET,,,reported,overdrive; buffer
 BF551,unidentified transistor,,,reported as JFET; marking and type pending,unknown
 MPF102,JFET,,,reported,buffer; booster
 2SK44,JFET,,,previously reported; exact marking pending,experimental
+2SD30,Ge BJT NPN,,,reported,booster; fuzz
+2SD352,Ge BJT NPN,,,reported,driver; fuzz
+2SA101,Ge BJT PNP,,,reported,treble booster
+2SA102,Ge BJT PNP,,,reported,treble booster; fuzz
+2SB56,Ge BJT PNP,,,reported,fuzz; preamp
+2SB57,Ge BJT PNP,,,reported,fuzz; driver
+2SB58,Ge BJT probable PNP,,,reported; exact datasheet pending,fuzz candidate
+AC187,Ge BJT NPN,,,reported,fuzz; driver
+AC127 (probable),Ge BJT NPN,,,reported NPN; marking uncertain; AC128 is PNP,fuzz; booster
+OC42,Ge BJT PNP,,,reported,treble booster
