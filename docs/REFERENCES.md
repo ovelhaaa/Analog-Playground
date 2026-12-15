@@ -48,3 +48,8 @@ Pendências: datasheets originais TDA1022, MN3205, MN3207, BL3207, NE570/571, TC
 - [RTC engineer guide 1986](https://retronik.silicium.org/DOCUMENTS/Composants/RTC/1986_RTC_Guide_Ingenieur.pdf#page=88) — historical BCY58 gain groups.
 - [NXP BF511](https://www.nxp.com/products/BF511); [Central 2N5458](https://www.mouser.com/datasheet/2/68/get_document-1518584.pdf).
 - [Metal Can Lab](METAL_CAN_LAB.md) — per-device sources and identification backlog.
+
+## Norton & Vintage Audio Lab
+- [LM3900 TI](https://www.ti.com/product/LM3900), [LM359 TI](https://www.ti.com/product/LM359), [CA3054](https://www.alldatasheet.com/html-pdf/66311/INTERSIL/CA3054/320/1/CA3054.html), [CA3083](https://www.alldatasheet.com/html-pdf/66317/INTERSIL/CA3083/320/1/CA3083.html).
+- [BA3830S ROHM](https://media.digikey.com/pdf/Data%20Sheets/Rohm%20PDFs/BA3830S.pdf) — block diagram and electrical table checked visually.
+- [Norton Audio Lab](NORTON_AUDIO_LAB.md) — individual references and qualification gaps.
